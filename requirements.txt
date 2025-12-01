@@ -1,0 +1,5 @@
+google-genai
+google-genai-agent-devkit
+fastapi
+uvicorn
+amadeus
